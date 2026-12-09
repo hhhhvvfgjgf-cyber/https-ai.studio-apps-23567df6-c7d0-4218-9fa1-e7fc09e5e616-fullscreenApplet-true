@@ -1,0 +1,6 @@
+{
+  "name": "Patna Royale: Ganga Ghat",
+  "description": "A 3D PUBG and Free Fire style Battle Royale set across Patna's iconic Golghar, Gandhi Maidan, Chai Tapri Bazaar, and Ganga Ghat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
